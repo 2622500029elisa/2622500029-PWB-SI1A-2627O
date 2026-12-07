@@ -3,9 +3,9 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost
--- Generation Time: Nov 23, 2026 at 08:33 AM
--- Server version: 8.0.30
--- PHP Version: 7.4.33
+-- Waktu pembuatan: 07 Des 2026 pada 04.30
+-- Versi server: 8.0.30
+-- Versi PHP: 7.4.33
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -24,7 +24,7 @@ SET time_zone = "+00:00";
 -- --------------------------------------------------------
 
 --
--- Table structure for table `tbl_kontak_2622500029`
+-- Struktur dari tabel `tbl_kontak_2622500029`
 --
 
 CREATE TABLE `tbl_kontak_2622500029` (
@@ -40,7 +40,7 @@ CREATE TABLE `tbl_kontak_2622500029` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 --
--- Dumping data for table `tbl_kontak_2622500029`
+-- Dumping data untuk tabel `tbl_kontak_2622500029`
 --
 
 INSERT INTO `tbl_kontak_2622500029` (`id`, `nama`, `email`, `semester`, `tanggal`, `jenis_pesan`, `minat`, `prodi`, `pesan`) VALUES
@@ -55,17 +55,17 @@ INSERT INTO `tbl_kontak_2622500029` (`id`, `nama`, `email`, `semester`, `tanggal
 --
 
 --
--- Indexes for table `tbl_kontak_2622500029`
+-- Indeks untuk tabel `tbl_kontak_2622500029`
 --
 ALTER TABLE `tbl_kontak_2622500029`
   ADD PRIMARY KEY (`id`);
 
 --
--- AUTO_INCREMENT for dumped tables
+-- AUTO_INCREMENT untuk tabel yang dibuang
 --
 
 --
--- AUTO_INCREMENT for table `tbl_kontak_2622500029`
+-- AUTO_INCREMENT untuk tabel `tbl_kontak_2622500029`
 --
 ALTER TABLE `tbl_kontak_2622500029`
   MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
