@@ -4,7 +4,7 @@ require_once("fungsi.php");
 require_once("koneksi.php"); # P11
 
 // P11: Mengambil data kontak dari basis data menggunakan operasi READ. 
-$sql = "SELECT * FROM tbl_kontak_2622500023"; 
+$sql = "SELECT * FROM tbl_kontak_2622500029"; 
 $hasil = mysqli_query($koneksi, $sql); 
 
 if (!$hasil) { 
@@ -169,7 +169,7 @@ $minatValid = array_values(array_unique($minatValid));
       } elseif ($aksiForm === "update") {
 
   // Memeriksa apakah data dengan ID tersebut tersedia.
-  $sqlCek = "SELECT id FROM tbl_kontak_2622500023 WHERE id = ?";
+  $sqlCek = "SELECT id FROM tbl_kontak_2622500029 WHERE id = ?";
   $stmtCek = mysqli_prepare($koneksi, $sqlCek);
   $recordAda = false;
 
@@ -476,7 +476,7 @@ $minatForm = ($recordDitemukan && !$hasOldInput)
         <h2>Selamat Datang</h2>
         <p>Halo, saya <?= tebal($namaMahasiswa); ?>. Saya sedang mempelajari matakuliah <strong><?= bersihkan(NAMA_MATA_KULIAH); ?></strong> pada tahun akademik <?= bersihkan($tahunAkademik); ?>.</p>
 
-        <img src="img/foto-mahasiswa.jpeg" width="100" height="140" alt="Foto profil Elisa Putri"/>      
+        <img src="img/foto-profil.jpeg" width="100" height="140" alt="Foto profil Elisa"/>      
       </section>
 
       <section id="about">
